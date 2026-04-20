@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafe Corniche - Corniche El Nil, Cairo</title>
+    <meta name="description" content="Cafe Corniche - 4.3⭐ (369 reviews) Open 24 hours. Best coffee & tea on Corniche El Nil, Semiramis InterContinental Cairo.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><i class="fas fa-coffee"></i> Cafe Corniche</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" onclick="toggleTheme()"><i class="fas fa-moon"></i></button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container">
+            <h1 class="fade-in">Cafe Corniche</h1>
+            <p class="fade-in">4.3⭐ (369 reviews) | Open 24 hours<br>Corniche El Nil, Semiramis InterContinental Cairo</p>
+            <a href="menu.html" class="btn fade-in">View Menu</a>
+            <a href="contact.html" class="btn fade-in">Reserve Table</a>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2>Why Choose Us</h2>
+            <div class="grid">
+                <div class="card fade-in">
+                    <i class="fas fa-crown" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>Prime Location</h3>
+                    <p>Stunning Nile views from Semiramis InterContinental. The perfect spot to unwind.</p>
+                </div>
+                <div class="card fade-in">
+                    <i class="fas fa-clock" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h3>Open 24/7</h3>
+                    <p>Your coffee sanctuary, anytime. Day or night, we're here for you.</p>
+                </div>
+                <div class="card fade-in">
+                    <i class="fas fa-star" style="font-size: 3rem; color: #FFD700; margin-bottom: 1rem;"></i>
+                    <h3>4.3⭐ Rating</h3>
+                    <p>369 happy customers can't be wrong. Join the cafe that Cairo loves.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta fade-in">
+        <div class="container">
+            <h3>☕ Ready for your coffee moment?</h3>
+            <p>Call <strong>02 27988000</strong> or reserve online</p>
+            <a href="tel:0227988000" class="btn">Call Now</a>
+            <a href="contact.html" class="btn">Book Table</a>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2>Customer Love</h2>
+            <div class="grid">
+                <div class="review fade-in">
+                    <div class="stars">★★★★☆</div>
+                    <p>"Special location with amazing Nile views. Perfect for coffee dates!"</p>
+                    <small>- Ahmed K.</small>
+                </div>
+                <div class="review fade-in">
+                    <div class="stars">★★★★★</div>
+                    <p>"Best Americano in Cairo. Open 24/7 = lifesaver for night owls."</p>
+                    <small>- Sara M.</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h3><i class="fas fa-coffee"></i> Cafe Corniche</h3>
+            <p>Corniche El Nil, Semiramis InterContinental Cairo, 11511</p>
+            <p><strong>📞 02 27988000</strong> | Open 24 hours</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-google"></i></a>
+            </div>
+            <p style="margin-top: 2rem; opacity: 0.8;">© 2024 Cafe Corniche. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleTheme() {
+            document.documentElement.dataset.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+        }
+
+        // Smooth scroll & fade animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => entry.isIntersecting && entry.target.classList.add('fade-in'));
+        });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
